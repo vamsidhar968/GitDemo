@@ -7,6 +7,8 @@ public class FirstClass {
 		
 		System.out.println("hey, this is my first test");
 		System.out.println("hey, this is my second test");
+		System.out.println("hey this is Amazing");
+		System.out.println("hey this is Amazing because its third test");
 		
 
 	}
